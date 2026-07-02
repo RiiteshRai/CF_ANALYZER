@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CF_COACH</title>
+</head>
+<body>
+
+    <header>
+        <h1>🏆 CF ANALYZER</h1>
+    </header>
+    
+    <main>
+       
+        <div class="control-panel">
+            <div class="input-group">
+                <label for="userId">Codeforces Handle :</label>
+                <input id="userId" placeholder="e.g., tourist" type="text">
+            </div>
+            
+            <div class="input-group">
+                <label for="aiSearch">Your Question : </label>
+                <input id="aiSearch" placeholder="Ask regarding your codeforces growth...">
+            </div>
+            
+            <button id="btn">Analyze & Ask</button>
+        </div>
+
+    
+        <div id="reply">
+            <div id="answer"></div>
+        </div>
+    </main>
+  
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+</body>
+</html>
